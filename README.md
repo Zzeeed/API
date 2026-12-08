@@ -2,7 +2,7 @@
 
 Tiers données du projet RT0705 : une API REST en Flask qui stocke les films dans MongoDB. Toutes les données échangées sont en JSON.
 
-Le lancement, la modélisation et l'architecture générale sont dans le README de `rt0705-serveur`, qui contient aussi le Dockerfile et le docker-compose.
+Le lancement, la modélisation et l'architecture générale sont dans le README de `serveur`, qui contient aussi le Dockerfile et le docker-compose.
 
 ```
 API/

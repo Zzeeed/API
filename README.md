@@ -1,4 +1,4 @@
-# RT0705 - API REST de la vidéothèque
+# RT0705  API REST de la vidéothèque
 
 Tiers données du projet RT0705 : une API REST en Flask qui stocke les films dans MongoDB. Toutes les données échangées sont en JSON.
 
